@@ -1,0 +1,4 @@
+Option,Strategy,Goal,New_Probability,Cost,Changes
+Option 1,Aumento de Acessos,Aumentar frequência de acesso,0.0%,3.71,Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+Option 2,Engajamento Social,Melhorar interação com colegas,92.9%,1.67,Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+Option 3,Participação em Atividades,Incentivar participação ativa,100.0%,3.10,Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0

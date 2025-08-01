@@ -1,0 +1,4 @@
+method,avg_cost
+CEM,
+CounterfactualEBM,2.45258574666683
+DiCE,13.563922893819258

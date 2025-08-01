@@ -1,0 +1,899 @@
+2025-05-09 09:31:26,086 - INFO - Unifying data
+2025-05-09 09:31:26,124 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 09:31:26,124 - INFO - ------------------------------------------------------------
+2025-05-09 09:31:26,124 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 09:31:26,124 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 09:31:26,124 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 09:31:26,124 - INFO - Participação em atividades: 0.0
+2025-05-09 09:31:26,124 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 09:31:26,124 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 09:31:26,124 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 09:31:26,124 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 09:31:26,124 - INFO - Mensagens de professores: 6.0
+2025-05-09 09:31:26,124 - INFO - Mensagens de colegas: 0.0
+2025-05-09 09:31:26,124 - INFO - Mensagens para colegas: 1.0
+2025-05-09 09:31:26,131 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 09:31:26,131 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 09:31:26,131 - INFO - Fóruns de discussão: 4.0
+2025-05-09 09:31:26,131 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 09:31:26,132 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 09:31:26,132 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 09:31:26,132 - INFO - Nova probabilidade: 0.0%
+2025-05-09 09:31:26,133 - INFO - Custo: 3.71
+2025-05-09 09:31:26,133 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 09:31:26,133 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 09:31:26,133 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 09:31:26,134 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 09:31:26,134 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 09:31:26,134 - INFO - Nova probabilidade: 92.9%
+2025-05-09 09:31:26,134 - INFO - Custo: 1.67
+2025-05-09 09:31:26,135 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 09:31:26,135 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 09:31:26,135 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 09:31:26,136 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 09:31:26,136 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 09:31:26,136 - INFO - Nova probabilidade: 100.0%
+2025-05-09 09:31:26,136 - INFO - Custo: 3.10
+2025-05-09 09:31:26,137 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 09:31:26,137 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:31:26,158 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 09:31:26,162 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:31:26,164 - INFO - Unifying data
+2025-05-09 09:31:26,190 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 09:31:26,292 - WARNING - Falha ao gerar contrafactual CEM: tf.placeholder() is not compatible with eager execution.
+2025-05-09 09:31:26,840 - INFO - DiCE: custo médio = 7.94
+2025-05-09 09:31:26,863 - INFO - Comparação de custos salva em cost_comparison_instance_0.csv
+2025-05-09 09:31:26,866 - INFO - Unifying data
+2025-05-09 09:31:26,892 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 09:31:26,898 - WARNING - Falha ao gerar contrafactual CEM: tf.placeholder() is not compatible with eager execution.
+2025-05-09 09:31:27,448 - INFO - DiCE: custo médio = 17.73
+2025-05-09 09:31:27,470 - INFO - Comparação de custos salva em cost_comparison_instance_1.csv
+2025-05-09 09:31:27,472 - INFO - Unifying data
+2025-05-09 09:31:27,484 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 09:31:27,499 - WARNING - Falha ao gerar contrafactual CEM: tf.placeholder() is not compatible with eager execution.
+2025-05-09 09:31:27,992 - INFO - DiCE: custo médio = 9.38
+2025-05-09 09:31:28,024 - INFO - Comparação de custos salva em cost_comparison_instance_2.csv
+2025-05-09 09:31:28,055 - INFO - Resumo de custos salvo em cost_summary.csv
+2025-05-09 09:31:28,076 - INFO - Tabela LaTeX salva em cost_summary.tex
+2025-05-09 09:31:28,077 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0                CEM        NaN
+1  CounterfactualEBM   2.452586
+2               DiCE  11.683291
+2025-05-09 09:31:28,078 - INFO - 
+Tabela LaTeX:
+\begin{table}
+\centering
+\caption{Custos Médios dos Métodos de Contrafactuais}
+\label{tab:cost_comparison}
+\begin{tabular}{|l|c|}
+\toprule
+           Método & Custo Médio \\
+\midrule
+              CEM &         NaN \\
+CounterfactualEBM &        2.45 \\
+             DiCE &       11.68 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+2025-05-09 09:41:21,689 - INFO - Unifying data
+2025-05-09 09:41:21,721 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 09:41:21,721 - INFO - ------------------------------------------------------------
+2025-05-09 09:41:21,721 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 09:41:21,721 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 09:41:21,721 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 09:41:21,721 - INFO - Participação em atividades: 0.0
+2025-05-09 09:41:21,721 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 09:41:21,721 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 09:41:21,721 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 09:41:21,721 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 09:41:21,721 - INFO - Mensagens de professores: 6.0
+2025-05-09 09:41:21,728 - INFO - Mensagens de colegas: 0.0
+2025-05-09 09:41:21,728 - INFO - Mensagens para colegas: 1.0
+2025-05-09 09:41:21,728 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 09:41:21,729 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 09:41:21,729 - INFO - Fóruns de discussão: 4.0
+2025-05-09 09:41:21,729 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 09:41:21,729 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 09:41:21,729 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 09:41:21,729 - INFO - Nova probabilidade: 0.0%
+2025-05-09 09:41:21,730 - INFO - Custo: 3.71
+2025-05-09 09:41:21,730 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 09:41:21,730 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 09:41:21,730 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 09:41:21,731 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 09:41:21,731 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 09:41:21,731 - INFO - Nova probabilidade: 92.9%
+2025-05-09 09:41:21,731 - INFO - Custo: 1.67
+2025-05-09 09:41:21,731 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 09:41:21,731 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 09:41:21,732 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 09:41:21,732 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 09:41:21,732 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 09:41:21,732 - INFO - Nova probabilidade: 100.0%
+2025-05-09 09:41:21,732 - INFO - Custo: 3.10
+2025-05-09 09:41:21,732 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 09:41:21,733 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:41:21,749 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 09:41:21,753 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:41:21,754 - INFO - Unifying data
+2025-05-09 09:41:21,775 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 09:41:21,779 - WARNING - From c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\compat\v2_compat.py:108: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2025-05-09 09:41:21,974 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:41:22,059 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target:0, which has shape (105, 2)
+2025-05-09 09:41:22,614 - INFO - DiCE: custo médio = 15.97
+2025-05-09 09:41:22,649 - INFO - Comparação de custos salva em cost_comparison_instance_0.csv
+2025-05-09 09:41:22,652 - INFO - Unifying data
+2025-05-09 09:41:22,663 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 09:41:22,771 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:41:22,788 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_1:0, which has shape (105, 2)
+2025-05-09 09:41:23,364 - INFO - DiCE: custo médio = 41.36
+2025-05-09 09:41:23,383 - INFO - Comparação de custos salva em cost_comparison_instance_1.csv
+2025-05-09 09:41:23,383 - INFO - Unifying data
+2025-05-09 09:41:23,414 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 09:41:24,070 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:41:24,090 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_2:0, which has shape (105, 2)
+2025-05-09 09:41:24,680 - INFO - DiCE: custo médio = 11.23
+2025-05-09 09:41:24,700 - INFO - Comparação de custos salva em cost_comparison_instance_2.csv
+2025-05-09 09:41:24,725 - INFO - Resumo de custos salvo em cost_summary.csv
+2025-05-09 09:41:24,739 - INFO - Tabela LaTeX salva em cost_summary.tex
+2025-05-09 09:41:24,739 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0                CEM        NaN
+1  CounterfactualEBM   2.452586
+2               DiCE  22.851746
+2025-05-09 09:41:24,739 - INFO - 
+Tabela LaTeX:
+\begin{table}
+\centering
+\caption{Custos Médios dos Métodos de Contrafactuais}
+\label{tab:cost_comparison}
+\begin{tabular}{|l|c|}
+\toprule
+           Método & Custo Médio \\
+\midrule
+              CEM &         NaN \\
+CounterfactualEBM &        2.45 \\
+             DiCE &       22.85 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+2025-05-09 09:50:27,062 - INFO - Unifying data
+2025-05-09 09:50:27,119 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 09:50:27,120 - INFO - ------------------------------------------------------------
+2025-05-09 09:50:27,120 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 09:50:27,121 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 09:50:27,122 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 09:50:27,122 - INFO - Participação em atividades: 0.0
+2025-05-09 09:50:27,122 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 09:50:27,122 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 09:50:27,122 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 09:50:27,124 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 09:50:27,124 - INFO - Mensagens de professores: 6.0
+2025-05-09 09:50:27,125 - INFO - Mensagens de colegas: 0.0
+2025-05-09 09:50:27,125 - INFO - Mensagens para colegas: 1.0
+2025-05-09 09:50:27,126 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 09:50:27,126 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 09:50:27,127 - INFO - Fóruns de discussão: 4.0
+2025-05-09 09:50:27,127 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 09:50:27,128 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 09:50:27,128 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 09:50:27,128 - INFO - Nova probabilidade: 0.0%
+2025-05-09 09:50:27,128 - INFO - Custo: 3.71
+2025-05-09 09:50:27,129 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 09:50:27,129 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 09:50:27,129 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 09:50:27,129 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 09:50:27,130 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 09:50:27,130 - INFO - Nova probabilidade: 92.9%
+2025-05-09 09:50:27,130 - INFO - Custo: 1.67
+2025-05-09 09:50:27,130 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 09:50:27,131 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 09:50:27,131 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 09:50:27,131 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 09:50:27,132 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 09:50:27,132 - INFO - Nova probabilidade: 100.0%
+2025-05-09 09:50:27,132 - INFO - Custo: 3.10
+2025-05-09 09:50:27,132 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 09:50:27,133 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:50:27,149 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 09:50:27,152 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:50:27,153 - INFO - Unifying data
+2025-05-09 09:50:27,173 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 09:50:27,275 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:50:27,294 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_3:0, which has shape (105, 2)
+2025-05-09 09:50:27,727 - INFO - DiCE: custo médio = 13.34
+2025-05-09 09:50:27,748 - INFO - Comparação de custos salva em cost_comparison_instance_0.csv
+2025-05-09 09:50:27,748 - INFO - Unifying data
+2025-05-09 09:50:27,772 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 09:50:27,858 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:50:27,883 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_4:0, which has shape (105, 2)
+2025-05-09 09:50:28,513 - INFO - DiCE: custo médio = 29.53
+2025-05-09 09:50:28,541 - INFO - Comparação de custos salva em cost_comparison_instance_1.csv
+2025-05-09 09:50:28,544 - INFO - Unifying data
+2025-05-09 09:50:28,559 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 09:50:28,646 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:50:28,676 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_5:0, which has shape (105, 2)
+2025-05-09 09:50:29,125 - INFO - DiCE: custo médio = 10.23
+2025-05-09 09:50:29,148 - INFO - Comparação de custos salva em cost_comparison_instance_2.csv
+2025-05-09 09:50:29,180 - INFO - Resumo de custos salvo em cost_summary.csv
+2025-05-09 09:50:29,200 - INFO - Tabela LaTeX salva em cost_summary.tex
+2025-05-09 09:50:29,202 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0                CEM        NaN
+1  CounterfactualEBM   2.452586
+2               DiCE  17.701727
+2025-05-09 09:50:29,203 - INFO - 
+Tabela LaTeX:
+\begin{table}
+\centering
+\caption{Custos Médios dos Métodos de Contrafactuais}
+\label{tab:cost_comparison}
+\begin{tabular}{|l|c|}
+\toprule
+           Método & Custo Médio \\
+\midrule
+              CEM &         NaN \\
+CounterfactualEBM &        2.45 \\
+             DiCE &       17.70 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+2025-05-09 09:50:47,436 - INFO - Unifying data
+2025-05-09 09:50:47,456 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 09:50:47,457 - INFO - ------------------------------------------------------------
+2025-05-09 09:50:47,457 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 09:50:47,458 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 09:50:47,458 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 09:50:47,458 - INFO - Participação em atividades: 0.0
+2025-05-09 09:50:47,458 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 09:50:47,460 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 09:50:47,460 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 09:50:47,461 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 09:50:47,461 - INFO - Mensagens de professores: 6.0
+2025-05-09 09:50:47,462 - INFO - Mensagens de colegas: 0.0
+2025-05-09 09:50:47,462 - INFO - Mensagens para colegas: 1.0
+2025-05-09 09:50:47,462 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 09:50:47,463 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 09:50:47,463 - INFO - Fóruns de discussão: 4.0
+2025-05-09 09:50:47,463 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 09:50:47,463 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 09:50:47,463 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 09:50:47,463 - INFO - Nova probabilidade: 0.0%
+2025-05-09 09:50:47,463 - INFO - Custo: 3.71
+2025-05-09 09:50:47,463 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 09:50:47,463 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 09:50:47,463 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 09:50:47,463 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 09:50:47,463 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 09:50:47,463 - INFO - Nova probabilidade: 92.9%
+2025-05-09 09:50:47,463 - INFO - Custo: 1.67
+2025-05-09 09:50:47,463 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 09:50:47,463 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 09:50:47,463 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 09:50:47,463 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 09:50:47,463 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 09:50:47,463 - INFO - Nova probabilidade: 100.0%
+2025-05-09 09:50:47,463 - INFO - Custo: 3.10
+2025-05-09 09:50:47,463 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 09:50:47,463 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:50:47,490 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 09:50:47,492 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:50:47,495 - INFO - Unifying data
+2025-05-09 09:50:47,515 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 09:50:47,629 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:50:47,660 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_6:0, which has shape (105, 2)
+2025-05-09 09:50:48,091 - INFO - DiCE: custo médio = 9.65
+2025-05-09 09:50:48,109 - INFO - Comparação de custos salva em cost_comparison_instance_0.csv
+2025-05-09 09:50:48,111 - INFO - Unifying data
+2025-05-09 09:50:48,131 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 09:50:48,211 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:50:48,242 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_7:0, which has shape (105, 2)
+2025-05-09 09:50:48,827 - INFO - DiCE: custo médio = 20.70
+2025-05-09 09:50:48,848 - INFO - Comparação de custos salva em cost_comparison_instance_1.csv
+2025-05-09 09:50:48,848 - INFO - Unifying data
+2025-05-09 09:50:48,872 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 09:50:48,944 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:50:48,977 - WARNING - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_8:0, which has shape (105, 2)
+2025-05-09 09:50:49,414 - INFO - DiCE: custo médio = 8.04
+2025-05-09 09:50:49,444 - INFO - Comparação de custos salva em cost_comparison_instance_2.csv
+2025-05-09 09:50:49,466 - INFO - Resumo de custos salvo em cost_summary.csv
+2025-05-09 09:50:49,477 - INFO - Tabela LaTeX salva em cost_summary.tex
+2025-05-09 09:50:49,477 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0                CEM        NaN
+1  CounterfactualEBM   2.452586
+2               DiCE  12.793681
+2025-05-09 09:50:49,477 - INFO - 
+Tabela LaTeX:
+\begin{table}
+\centering
+\caption{Custos Médios dos Métodos de Contrafactuais}
+\label{tab:cost_comparison}
+\begin{tabular}{|l|c|}
+\toprule
+           Método & Custo Médio \\
+\midrule
+              CEM &         NaN \\
+CounterfactualEBM &        2.45 \\
+             DiCE &       12.79 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+2025-05-09 09:53:31,568 - INFO - Unifying data
+2025-05-09 09:53:31,595 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 09:53:31,597 - INFO - ------------------------------------------------------------
+2025-05-09 09:53:31,597 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 09:53:31,598 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 09:53:31,599 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 09:53:31,599 - INFO - Participação em atividades: 0.0
+2025-05-09 09:53:31,600 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 09:53:31,600 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 09:53:31,601 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 09:53:31,601 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 09:53:31,602 - INFO - Mensagens de professores: 6.0
+2025-05-09 09:53:31,602 - INFO - Mensagens de colegas: 0.0
+2025-05-09 09:53:31,603 - INFO - Mensagens para colegas: 1.0
+2025-05-09 09:53:31,603 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 09:53:31,603 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 09:53:31,604 - INFO - Fóruns de discussão: 4.0
+2025-05-09 09:53:31,605 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 09:53:31,606 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 09:53:31,607 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 09:53:31,607 - INFO - Nova probabilidade: 0.0%
+2025-05-09 09:53:31,608 - INFO - Custo: 3.71
+2025-05-09 09:53:31,608 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 09:53:31,609 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 09:53:31,609 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 09:53:31,610 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 09:53:31,610 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 09:53:31,610 - INFO - Nova probabilidade: 92.9%
+2025-05-09 09:53:31,611 - INFO - Custo: 1.67
+2025-05-09 09:53:31,611 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 09:53:31,612 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 09:53:31,612 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 09:53:31,612 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 09:53:31,613 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 09:53:31,613 - INFO - Nova probabilidade: 100.0%
+2025-05-09 09:53:31,614 - INFO - Custo: 3.10
+2025-05-09 09:53:31,614 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 09:53:31,614 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:53:31,621 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 09:53:31,621 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:53:31,621 - INFO - Unifying data
+2025-05-09 09:53:31,650 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 09:53:31,754 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:53:31,780 - ERROR - Falha detalhada no CEM: Cannot feed value of shape (1,) for Tensor assign_target:0, which has shape (105, 2)
+Traceback (most recent call last):
+  File "C:\Users\rodri\AppData\Local\Temp\ipykernel_30196\578121631.py", line 291, in generate_cem_ebm
+    cem_exp = cem.explain(instance_np[0], Y=y_pred, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 695, in explain
+    best_attack, grads = self.attack(X, Y=Y, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 524, in attack
+    self.sess.run(self.setup, {self.assign_orig: X,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 972, in run
+    result = self._run(None, fetches, feed_dict, options_ptr,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 1189, in _run
+    raise ValueError(
+ValueError: Cannot feed value of shape (1,) for Tensor assign_target:0, which has shape (105, 2)
+2025-05-09 09:59:20,511 - INFO - Unifying data
+2025-05-09 09:59:20,557 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 09:59:20,558 - INFO - ------------------------------------------------------------
+2025-05-09 09:59:20,558 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 09:59:20,559 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 09:59:20,559 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 09:59:20,559 - INFO - Participação em atividades: 0.0
+2025-05-09 09:59:20,560 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 09:59:20,560 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 09:59:20,561 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 09:59:20,562 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 09:59:20,562 - INFO - Mensagens de professores: 6.0
+2025-05-09 09:59:20,562 - INFO - Mensagens de colegas: 0.0
+2025-05-09 09:59:20,563 - INFO - Mensagens para colegas: 1.0
+2025-05-09 09:59:20,563 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 09:59:20,563 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 09:59:20,564 - INFO - Fóruns de discussão: 4.0
+2025-05-09 09:59:20,564 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 09:59:20,564 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 09:59:20,564 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 09:59:20,564 - INFO - Nova probabilidade: 0.0%
+2025-05-09 09:59:20,564 - INFO - Custo: 3.71
+2025-05-09 09:59:20,565 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 09:59:20,565 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 09:59:20,565 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 09:59:20,565 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 09:59:20,566 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 09:59:20,566 - INFO - Nova probabilidade: 92.9%
+2025-05-09 09:59:20,566 - INFO - Custo: 1.67
+2025-05-09 09:59:20,567 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 09:59:20,567 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 09:59:20,567 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 09:59:20,567 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 09:59:20,567 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 09:59:20,567 - INFO - Nova probabilidade: 100.0%
+2025-05-09 09:59:20,567 - INFO - Custo: 3.10
+2025-05-09 09:59:20,568 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 09:59:20,568 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:59:20,580 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 09:59:20,582 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 09:59:20,585 - INFO - Unifying data
+2025-05-09 09:59:20,606 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 09:59:20,707 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 09:59:20,722 - ERROR - Falha detalhada no CEM: Cannot feed value of shape (1,) for Tensor assign_target:0, which has shape (105, 2)
+Traceback (most recent call last):
+  File "C:\Users\rodri\AppData\Local\Temp\ipykernel_30196\3621147364.py", line 300, in generate_cem_ebm
+    cem_exp = cem.explain(instance_np[0], Y=y_pred, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 695, in explain
+    best_attack, grads = self.attack(X, Y=Y, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 524, in attack
+    self.sess.run(self.setup, {self.assign_orig: X,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 972, in run
+    result = self._run(None, fetches, feed_dict, options_ptr,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 1189, in _run
+    raise ValueError(
+ValueError: Cannot feed value of shape (1,) for Tensor assign_target:0, which has shape (105, 2)
+2025-05-09 10:19:47,610 - INFO - Unifying data
+2025-05-09 10:19:47,635 - INFO - Instância Original (Probabilidade: 100.0%)
+2025-05-09 10:19:47,649 - INFO - ------------------------------------------------------------
+2025-05-09 10:19:47,649 - INFO - Acessos semanais à plataforma: 0.08
+2025-05-09 10:19:47,649 - INFO - Acessos no turno matutino: 0.0
+2025-05-09 10:19:47,650 - INFO - Acessos no turno vespertino: 2.0
+2025-05-09 10:19:47,650 - INFO - Participação em atividades: 0.0
+2025-05-09 10:19:47,651 - INFO - Mensagens enviadas (semanais): 0.04
+2025-05-09 10:19:47,651 - INFO - Acessos aos fóruns: 0.0
+2025-05-09 10:19:47,651 - INFO - Total mensagens enviadas: 0.0
+2025-05-09 10:19:47,651 - INFO - Total mensagens recebidas: 9.0
+2025-05-09 10:19:47,652 - INFO - Mensagens de professores: 6.0
+2025-05-09 10:19:47,652 - INFO - Mensagens de colegas: 0.0
+2025-05-09 10:19:47,652 - INFO - Mensagens para colegas: 1.0
+2025-05-09 10:19:47,653 - INFO - Recursos disponibilizados: 0.0
+2025-05-09 10:19:47,653 - INFO - Atividades disponibilizadas: 11.0
+2025-05-09 10:19:47,653 - INFO - Fóruns de discussão: 4.0
+2025-05-09 10:19:47,653 - INFO - 
+Sugestões de Intervenção:
+2025-05-09 10:19:47,654 - INFO - 
+Opção 1: Aumento de Acessos
+2025-05-09 10:19:47,654 - INFO - Objetivo: Aumentar frequência de acesso
+2025-05-09 10:19:47,654 - INFO - Nova probabilidade: 0.0%
+2025-05-09 10:19:47,655 - INFO - Custo: 3.71
+2025-05-09 10:19:47,655 - INFO -  - Acessos semanais à plataforma: 0.08 → 4.31
+2025-05-09 10:19:47,655 - INFO -  - Acessos no turno matutino: 0.0 → 27.0
+2025-05-09 10:19:47,655 - INFO -  - Acessos no turno vespertino: 2.0 → 42.0
+2025-05-09 10:19:47,655 - INFO - 
+Opção 2: Engajamento Social
+2025-05-09 10:19:47,656 - INFO - Objetivo: Melhorar interação com colegas
+2025-05-09 10:19:47,656 - INFO - Nova probabilidade: 92.9%
+2025-05-09 10:19:47,656 - INFO - Custo: 1.67
+2025-05-09 10:19:47,656 - INFO -  - Acessos aos fóruns: 0.0 → 31.0
+2025-05-09 10:19:47,656 - INFO -  - Mensagens de colegas: 0.0 → 3.0
+2025-05-09 10:19:47,656 - INFO -  - Mensagens para colegas: 1.0 → 2.0
+2025-05-09 10:19:47,657 - INFO - 
+Opção 3: Participação em Atividades
+2025-05-09 10:19:47,657 - INFO - Objetivo: Incentivar participação ativa
+2025-05-09 10:19:47,657 - INFO - Nova probabilidade: 100.0%
+2025-05-09 10:19:47,657 - INFO - Custo: 3.10
+2025-05-09 10:19:47,657 - INFO -  - Participação em atividades: 0.0 → 8.83
+2025-05-09 10:19:47,657 - INFO -  - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 10:19:47,684 - INFO - Tabela de contrafactuais salva em counterfactuals_instance_11.csv
+2025-05-09 10:19:47,684 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 10:19:47,684 - INFO - Unifying data
+2025-05-09 10:19:47,717 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 10:19:48,010 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 10:19:48,216 - ERROR - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_9:0, which has shape (105, 2)
+Traceback (most recent call last):
+  File "C:\Users\rodri\AppData\Local\Temp\ipykernel_30196\1739412488.py", line 303, in generate_cem_ebm
+    cem_exp = cem.explain(instance_np[0], Y=y_pred, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 695, in explain
+    best_attack, grads = self.attack(X, Y=Y, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 524, in attack
+    self.sess.run(self.setup, {self.assign_orig: X,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 972, in run
+    result = self._run(None, fetches, feed_dict, options_ptr,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 1189, in _run
+    raise ValueError(
+ValueError: Cannot feed value of shape (1,) for Tensor assign_target_9:0, which has shape (105, 2)
+2025-05-09 10:19:48,854 - INFO - DiCE: custo médio = 7.58
+2025-05-09 10:19:48,875 - INFO - Comparação de custos salva em cost_comparison_instance_0.csv
+2025-05-09 10:19:48,879 - INFO - Unifying data
+2025-05-09 10:19:48,909 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 10:19:49,032 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 10:19:49,087 - ERROR - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_10:0, which has shape (105, 2)
+Traceback (most recent call last):
+  File "C:\Users\rodri\AppData\Local\Temp\ipykernel_30196\1739412488.py", line 303, in generate_cem_ebm
+    cem_exp = cem.explain(instance_np[0], Y=y_pred, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 695, in explain
+    best_attack, grads = self.attack(X, Y=Y, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 524, in attack
+    self.sess.run(self.setup, {self.assign_orig: X,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 972, in run
+    result = self._run(None, fetches, feed_dict, options_ptr,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 1189, in _run
+    raise ValueError(
+ValueError: Cannot feed value of shape (1,) for Tensor assign_target_10:0, which has shape (105, 2)
+2025-05-09 10:19:49,839 - INFO - DiCE: custo médio = 25.65
+2025-05-09 10:19:49,858 - INFO - Comparação de custos salva em cost_comparison_instance_1.csv
+2025-05-09 10:19:49,858 - INFO - Unifying data
+2025-05-09 10:19:49,882 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 10:19:49,994 - WARNING - Currently only single instance explanations supported (first dim = 1), but first dim = 105
+2025-05-09 10:19:50,054 - ERROR - Falha ao gerar contrafactual CEM: Cannot feed value of shape (1,) for Tensor assign_target_11:0, which has shape (105, 2)
+Traceback (most recent call last):
+  File "C:\Users\rodri\AppData\Local\Temp\ipykernel_30196\1739412488.py", line 303, in generate_cem_ebm
+    cem_exp = cem.explain(instance_np[0], Y=y_pred, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 695, in explain
+    best_attack, grads = self.attack(X, Y=Y, verbose=verbose)
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\alibi\explainers\cem.py", line 524, in attack
+    self.sess.run(self.setup, {self.assign_orig: X,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 972, in run
+    result = self._run(None, fetches, feed_dict, options_ptr,
+  File "c:\Users\rodri\miniconda3\envs\alibi_stable\lib\site-packages\tensorflow\python\client\session.py", line 1189, in _run
+    raise ValueError(
+ValueError: Cannot feed value of shape (1,) for Tensor assign_target_11:0, which has shape (105, 2)
+2025-05-09 10:19:52,187 - INFO - DiCE: custo médio = 7.46
+2025-05-09 10:19:52,226 - INFO - Comparação de custos salva em cost_comparison_instance_2.csv
+2025-05-09 10:19:52,255 - INFO - Resumo de custos salvo em cost_summary.csv
+2025-05-09 10:19:52,291 - INFO - Tabela LaTeX salva em cost_summary.tex
+2025-05-09 10:19:52,300 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0                CEM        NaN
+1  CounterfactualEBM   2.452586
+2               DiCE  13.563923
+2025-05-09 10:19:52,301 - INFO - 
+Tabela LaTeX:
+\begin{table}
+\centering
+\caption{Custos Médios dos Métodos de Contrafactuais}
+\label{tab:cost_comparison}
+\begin{tabular}{|l|c|}
+\toprule
+           Método & Custo Médio \\
+\midrule
+CounterfactualEBM &        2.45 \\
+             DiCE &       13.56 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+2025-05-09 10:23:52,930 - INFO - Unifying data
+2025-05-09 10:23:52,948 - INFO - Instância Original (Probabilidade: 100.0%)
+------------------------------------------------------------
+Acessos semanais à plataforma: 0.08
+Acessos no turno matutino: 0.0
+Acessos no turno vespertino: 2.0
+Participação em atividades: 0.0
+Mensagens enviadas (semanais): 0.04
+Acessos aos fóruns: 0.0
+Total mensagens enviadas: 0.0
+Total mensagens recebidas: 9.0
+Mensagens de professores: 6.0
+Mensagens de colegas: 0.0
+Mensagens para colegas: 1.0
+Recursos disponibilizados: 0.0
+Atividades disponibilizadas: 11.0
+Fóruns de discussão: 4.0
+
+Sugestões de Intervenção:
+
+Opção 1: Aumento de Acessos
+Objetivo: Aumentar frequência de acesso
+Nova probabilidade: 0.0%
+Custo: 3.71
+ - Acessos semanais à plataforma: 0.08 → 4.31
+ - Acessos no turno matutino: 0.0 → 27.0
+ - Acessos no turno vespertino: 2.0 → 42.0
+
+Opção 2: Engajamento Social
+Objetivo: Melhorar interação com colegas
+Nova probabilidade: 92.9%
+Custo: 1.67
+ - Acessos aos fóruns: 0.0 → 31.0
+ - Mensagens de colegas: 0.0 → 3.0
+ - Mensagens para colegas: 1.0 → 2.0
+
+Opção 3: Participação em Atividades
+Objetivo: Incentivar participação ativa
+Nova probabilidade: 100.0%
+Custo: 3.10
+ - Participação em atividades: 0.0 → 8.83
+ - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 10:23:52,950 - INFO - 
+Tabela de Contrafactuais:
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 10:23:52,950 - INFO - Unifying data
+2025-05-09 10:23:52,967 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 10:23:53,417 - INFO - DiCE: custo médio = 8.84
+2025-05-09 10:23:53,417 - INFO - Unifying data
+2025-05-09 10:23:53,449 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 10:23:53,981 - INFO - DiCE: custo médio = 25.19
+2025-05-09 10:23:53,981 - INFO - Unifying data
+2025-05-09 10:23:54,014 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 10:23:54,453 - INFO - DiCE: custo médio = 8.74
+2025-05-09 10:23:54,459 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0  CounterfactualEBM   2.452586
+1               DiCE  14.254655
+2025-05-09 11:05:22,094 - INFO - Unifying data
+2025-05-09 11:05:22,131 - INFO - Instância Original (Probabilidade: 100.0%)
+------------------------------------------------------------
+Acessos semanais à plataforma: 0.08
+Acessos no turno matutino: 0.0
+Acessos no turno vespertino: 2.0
+Participação em atividades: 0.0
+Mensagens enviadas (semanais): 0.04
+Acessos aos fóruns: 0.0
+Total mensagens enviadas: 0.0
+Total mensagens recebidas: 9.0
+Mensagens de professores: 6.0
+Mensagens de colegas: 0.0
+Mensagens para colegas: 1.0
+Recursos disponibilizados: 0.0
+Atividades disponibilizadas: 11.0
+Fóruns de discussão: 4.0
+
+Sugestões de Intervenção:
+
+Opção 1: Aumento de Acessos
+Objetivo: Aumentar frequência de acesso
+Nova probabilidade: 0.0%
+Custo: 3.71
+ - Acessos semanais à plataforma: 0.08 → 4.31
+ - Acessos no turno matutino: 0.0 → 27.0
+ - Acessos no turno vespertino: 2.0 → 42.0
+
+Opção 2: Engajamento Social
+Objetivo: Melhorar interação com colegas
+Nova probabilidade: 92.9%
+Custo: 1.67
+ - Acessos aos fóruns: 0.0 → 31.0
+ - Mensagens de colegas: 0.0 → 3.0
+ - Mensagens para colegas: 1.0 → 2.0
+
+Opção 3: Participação em Atividades
+Objetivo: Incentivar participação ativa
+Nova probabilidade: 100.0%
+Custo: 3.10
+ - Participação em atividades: 0.0 → 8.83
+ - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 11:05:22,143 - INFO - 
+Tabela de Contrafactuais (CounterfactualEBM):
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-09 11:05:22,749 - INFO - Instância Original (Probabilidade: 100.0%)
+------------------------------------------------------------
+Acessos semanais à plataforma: 0.08
+Acessos no turno matutino: 0.0
+Acessos no turno vespertino: 2.0
+Participação em atividades: 0.0
+Mensagens enviadas (semanais): 0.04
+Acessos aos fóruns: 0.0
+Total mensagens enviadas: 0.0
+Total mensagens recebidas: 9.0
+Mensagens de professores: 6.0
+Mensagens de colegas: 0.0
+Mensagens para colegas: 1.0
+Recursos disponibilizados: 0.0
+Atividades disponibilizadas: 11.0
+Fóruns de discussão: 4.0
+
+Contrafactuais DiCE:
+
+Opção 1: Contrafactual DiCE 1
+Objetivo: Reduzir probabilidade de evasão
+Nova probabilidade: 46.9%
+Custo: 7.63
+ - Acessos no turno vespertino: 2.0 → 254.9
+
+Opção 2: Contrafactual DiCE 2
+Objetivo: Reduzir probabilidade de evasão
+Nova probabilidade: 0.0%
+Custo: 11.91
+ - Mensagens enviadas (semanais): 0.04 → 8.9
+
+Opção 3: Contrafactual DiCE 3
+Objetivo: Reduzir probabilidade de evasão
+Nova probabilidade: 0.0%
+Custo: 6.59
+ - Acessos semanais à plataforma: 0.08 → 8.4
+ - Mensagens enviadas (semanais): 0.04 → 2.9
+2025-05-09 11:05:22,773 - INFO - 
+Tabela de Contrafactuais (DiCE):
+     Option               Strategy                             Goal New_Probability   Cost                                                                               Changes
+0  Option 1  DiCE Counterfactual 1  Reduzir probabilidade de evasão           46.9%   7.63                                              Acessos no turno vespertino: 2.0 → 254.9
+1  Option 2  DiCE Counterfactual 2  Reduzir probabilidade de evasão            0.0%  11.91                                             Mensagens enviadas (semanais): 0.04 → 8.9
+2  Option 3  DiCE Counterfactual 3  Reduzir probabilidade de evasão            0.0%   6.59  Acessos semanais à plataforma: 0.08 → 8.4; Mensagens enviadas (semanais): 0.04 → 2.9
+2025-05-09 11:05:22,775 - INFO - Unifying data
+2025-05-09 11:05:22,794 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-09 11:05:23,298 - INFO - DiCE: custo médio = 15.26
+2025-05-09 11:05:23,298 - INFO - Unifying data
+2025-05-09 11:05:23,318 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-09 11:05:23,845 - INFO - DiCE: custo médio = 35.11
+2025-05-09 11:05:23,845 - INFO - Unifying data
+2025-05-09 11:05:23,878 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-09 11:05:24,422 - INFO - DiCE: custo médio = 10.71
+2025-05-09 11:05:24,433 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0  CounterfactualEBM   2.452586
+1               DiCE  20.357922
+2025-05-12 09:38:40,135 - INFO - Unifying data
+2025-05-12 09:38:40,182 - INFO - Instância Original (Probabilidade: 100.0%)
+------------------------------------------------------------
+Acessos semanais à plataforma: 0.08
+Acessos no turno matutino: 0.0
+Acessos no turno vespertino: 2.0
+Participação em atividades: 0.0
+Mensagens enviadas (semanais): 0.04
+Acessos aos fóruns: 0.0
+Total mensagens enviadas: 0.0
+Total mensagens recebidas: 9.0
+Mensagens de professores: 6.0
+Mensagens de colegas: 0.0
+Mensagens para colegas: 1.0
+Recursos disponibilizados: 0.0
+Atividades disponibilizadas: 11.0
+Fóruns de discussão: 4.0
+
+Sugestões de Intervenção:
+
+Opção 1: Aumento de Acessos
+Objetivo: Aumentar frequência de acesso
+Nova probabilidade: 0.0%
+Custo: 3.71
+ - Acessos semanais à plataforma: 0.08 → 4.31
+ - Acessos no turno matutino: 0.0 → 27.0
+ - Acessos no turno vespertino: 2.0 → 42.0
+
+Opção 2: Engajamento Social
+Objetivo: Melhorar interação com colegas
+Nova probabilidade: 92.9%
+Custo: 1.67
+ - Acessos aos fóruns: 0.0 → 31.0
+ - Mensagens de colegas: 0.0 → 3.0
+ - Mensagens para colegas: 1.0 → 2.0
+
+Opção 3: Participação em Atividades
+Objetivo: Incentivar participação ativa
+Nova probabilidade: 100.0%
+Custo: 3.10
+ - Participação em atividades: 0.0 → 8.83
+ - Atividades disponibilizadas: 11.0 → 13.0
+2025-05-12 09:38:40,184 - INFO - 
+Tabela de Contrafactuais (CounterfactualEBM):
+     Option                    Strategy                            Goal New_Probability  Cost                                                                                                                     Changes
+0  Option 1          Aumento de Acessos   Aumentar frequência de acesso            0.0%  3.71  Acessos semanais à plataforma: 0.08 → 4.31; Acessos no turno matutino: 0.0 → 27.0; Acessos no turno vespertino: 2.0 → 42.0
+1  Option 2          Engajamento Social  Melhorar interação com colegas           92.9%  1.67                          Acessos aos fóruns: 0.0 → 31.0; Mensagens de colegas: 0.0 → 3.0; Mensagens para colegas: 1.0 → 2.0
+2  Option 3  Participação em Atividades   Incentivar participação ativa          100.0%  3.10                                            Participação em atividades: 0.0 → 8.83; Atividades disponibilizadas: 11.0 → 13.0
+2025-05-12 09:38:40,738 - INFO - Instância Original (Probabilidade: 100.0%)
+------------------------------------------------------------
+Acessos semanais à plataforma: 0.08
+Acessos no turno matutino: 0.0
+Acessos no turno vespertino: 2.0
+Participação em atividades: 0.0
+Mensagens enviadas (semanais): 0.04
+Acessos aos fóruns: 0.0
+Total mensagens enviadas: 0.0
+Total mensagens recebidas: 9.0
+Mensagens de professores: 6.0
+Mensagens de colegas: 0.0
+Mensagens para colegas: 1.0
+Recursos disponibilizados: 0.0
+Atividades disponibilizadas: 11.0
+Fóruns de discussão: 4.0
+
+Contrafactuais DiCE:
+
+Opção 1: Contrafactual DiCE 1
+Objetivo: Reduzir probabilidade de evasão
+Nova probabilidade: 0.0%
+Custo: 13.01
+ - Mensagens enviadas (semanais): 0.04 → 4.1
+ - Disciplina_Fundamentos Sociológicos da Educação: 0.0 → 1.0
+
+Opção 2: Contrafactual DiCE 2
+Objetivo: Reduzir probabilidade de evasão
+Nova probabilidade: 21.7%
+Custo: 12.12
+ - Acessos no turno vespertino: 2.0 → 253.2
+ - Recursos disponibilizados: 0.0 → 21.8
+
+Opção 3: Contrafactual DiCE 3
+Objetivo: Reduzir probabilidade de evasão
+Nova probabilidade: 10.3%
+Custo: 19.38
+ - Acessos semanais à plataforma: 0.08 → 11.6
+ - Disciplina_Química Geral : 0.0 → 1.0
+2025-05-12 09:38:40,764 - INFO - 
+Tabela de Contrafactuais (DiCE):
+     Option               Strategy                             Goal New_Probability   Cost                                                                                                Changes
+0  Option 1  DiCE Counterfactual 1  Reduzir probabilidade de evasão            0.0%  13.01  Mensagens enviadas (semanais): 0.04 → 4.1; Disciplina_Fundamentos Sociológicos da Educação: 0.0 → 1.0
+1  Option 2  DiCE Counterfactual 2  Reduzir probabilidade de evasão           21.7%  12.12                        Acessos no turno vespertino: 2.0 → 253.2; Recursos disponibilizados: 0.0 → 21.8
+2  Option 3  DiCE Counterfactual 3  Reduzir probabilidade de evasão           10.3%  19.38                       Acessos semanais à plataforma: 0.08 → 11.6; Disciplina_Química Geral : 0.0 → 1.0
+2025-05-12 09:38:40,765 - INFO - Unifying data
+2025-05-12 09:38:40,783 - INFO - CounterfactualEBM: custo médio = 2.09
+2025-05-12 09:38:41,343 - INFO - DiCE: custo médio = 26.28
+2025-05-12 09:38:41,344 - INFO - Unifying data
+2025-05-12 09:38:41,369 - INFO - CounterfactualEBM: custo médio = 2.21
+2025-05-12 09:38:41,932 - INFO - DiCE: custo médio = 38.09
+2025-05-12 09:38:41,932 - INFO - Unifying data
+2025-05-12 09:38:41,955 - INFO - CounterfactualEBM: custo médio = 3.06
+2025-05-12 09:38:42,478 - INFO - DiCE: custo médio = 11.13
+2025-05-12 09:38:42,488 - INFO - 
+Resumo de Custos Médios:
+              method   avg_cost
+0  CounterfactualEBM   2.452586
+1               DiCE  25.169772

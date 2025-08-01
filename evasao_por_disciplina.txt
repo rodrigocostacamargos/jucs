@@ -1,0 +1,86 @@
+Disciplina EVASAO
+"Anatomia Fisiologia  Humana" 12.0
+Antropologia 27.0
+"Avaliação Educacional" 27.0
+"Avaliação da Aprendizagem" 27.0
+"Bioestatística " 12.0
+"Bioquimica II" 12.0
+"Bioquímica I" 12.0
+"Bioteconologia (8º)" 12.0
+Bioética 12.0
+"Botânica Sistemática" 12.0
+Citogenética 12.0
+Citologia 12.0
+"Conteúdo e Metodologia em Ciências da Natureza" 27.0
+"Conteúdo e Metodologia em Geografia" 27.0
+"Conteúdo e Metodologia em História" 27.0
+"Conteúdo e Metodologia em Língua Portuguesa" 27.0
+"Conteúdo e Metodologia em Matemática" 27.0
+"Coordenação Pedagógica" 27.0
+"Currículo e Contemporaneidade" 27.0
+Didática 39.0
+"Ecologia (8º)" 12.0
+"Educação Ambiental" 12.0
+"Educação e Multiculturalismo" 27.0
+"Educação e Tecnologia" 27.0
+"Educação e Trabalho" 27.0
+"Elementos da Geologia" 12.0
+Embriologia 12.0
+"Filosofia da Educação" 39.0
+"Fisiologia Comparada (8º)" 12.0
+"Fisiologia Vegetal " 12.0
+"Fundamentos Filosóficos da Educação" 27.0
+"Fundamentos Sociológicos da Educação" 27.0
+"Fundamentos da Educação Infantil" 27.0
+"Física Aplicada à Biologia" 12.0
+"Genética Geral" 12.0
+"Genética Molecular " 12.0
+"Gestão e Organização Escolar" 27.0
+"Histologia " 12.0
+"História da Biologia" 12.0
+"História da Educação" 27.0
+"História da Educação no Brasil" 27.0
+"Informática Aplicada à Biologia" 12.0
+"Informática na Educação" 27.0
+"Introdução a Filosofia da Ciência" 12.0
+Libras 27.0
+"Linguagem na Produção do Conhecimento" 27.0
+"Literatura Infantil" 27.0
+"Língua Portuguesa: Sintaxe e Semântica" 27.0
+"Metodologia Científica" 39.0
+"Microbiologia (8º)" 12.0
+"Morfoanatomia Vegetal" 12.0
+"Movimentos Sociais" 27.0
+"Organização da Educação Básica" 12.0
+"Organização da Educação Nacional" 27.0
+"Pesquisa em Educação" 27.0
+"Planejamento Educacional" 27.0
+"Projeto de Pesquisa" 27.0
+"Prática I" 12.0
+"Prática III" 12.0
+"Prática IV" 12.0
+"Prática Pedagogica III" 27.0
+"Prática Pedagógica 1" 27.0
+"Prática Pedagógica II" 27.0
+"Prática Pedagógica IV" 27.0
+"Prática Pedagógica VI" 27.0
+"Prática Pedagógica VII" 27.0
+"Prática Pedagógica VIII" 27.0
+"Prática V" 12.0
+"Prática VI " 12.0
+"Prática VII" 12.0
+"Prática VIII (8º)" 12.0
+"Prática de  Laboratório " 12.0
+Prática II 12.0
+"Psicologia Evolutiva " 12.0
+"Psicologia da Aprendizagem" 39.0
+"Psicologia do Desenvolvimento" 27.0
+"Química Geral " 12.0
+"Química Orgânica" 12.0
+"Relações Interpessoais e Dinâmica de Grupo" 27.0
+"Sociologia da Educação (8º)" 12.0
+"Tecnologias e Mídias Educacionais" 12.0
+"Zoologia Geral" 12.0
+"Zoologia dos Invertebrados" 12.0
+"Zoologia dos Vertebrados " 12.0
+"Ética e Cidadania" 27.0
